@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "hypixelrejoin",
+    "name": "Hypixel Rejoin",
+    "description": "Keeps a short local history of Hypixel game modes for quick re-queueing.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "clientSideOnly": true,
+    "authorList": [
+      "Tarot"
+    ]
+  }
+]
